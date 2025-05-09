@@ -1,12 +1,10 @@
 Readability
-
 - [ ] Is the code easy to read and understand?
 - [ ] Are meaningful variable and function names used? 
 ***
 Functionality
 - [ ] Does the code do what it's supposed to?
 - [ ] Have you tested it with different inputs?
-
 ***
 Efficiency
 - [ ] Is there any unnecessary repetition (can you use loops or functions)?
@@ -27,7 +25,6 @@ Readability
 Functionality
 - [ ] Does the code do what it's supposed to?
 - [ ] Have you tested it with different inputs?
-
 ***
 Efficiency
 - [ ] Is there any unnecessary repetition (can you use loops or functions)?
